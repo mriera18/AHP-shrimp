@@ -4,7 +4,7 @@
 
 This repository contains the R script and aggregated data matrices used to reproduce the Analytic Hierarchy Process (AHP) analysis presented in the study:
 
-**"ANÁLISIS MULTICRITERIO PARA LA VALORIZACIÓN DE RESIDUOS DEL PROCESAMIENTO DE CAMARÓN: UN ESTUDIO DE CASO EN EL CONTEXTO ECUATORIANO"**
+**"MULTI-CRITERIA PRIORITIZATION FOR THE VALORIZATION OF SHRIMP PROCESSING WASTE: A CASE STUDY IN THE ECUADORIAN CONTEXT"**
 
 The study applies the AHP methodology to prioritize four potential alternatives for shrimp processing waste valorization in the Ecuadorian context.
 
