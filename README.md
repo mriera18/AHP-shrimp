@@ -68,9 +68,9 @@ install.packages(c(
 ## Reproducing the analysis
 
 1. Download or clone this repository.
-2. Open the file `AHP_shrimp_waste_analysis.R` in RStudio.
+2. Open the file `AHP_shrimp_EN.R` in RStudio.
 3. Run the script.
-4. When prompted, select the file `Supplementary_Material_1.xlsx`.
+4. When prompted, select the file `supplementary_data_repository.xlsx`.
 5. The script will process the aggregated matrices and generate the corresponding numerical results, tables, and sensitivity analysis figure.
 
 The output files are saved in the same directory as the selected Excel input file.
