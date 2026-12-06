@@ -16,16 +16,16 @@ shrimp-waste-valorization-ahp/
 ├── README.md
 │
 ├── scripts/
-│   └── AHP_shrimp_waste_analysis.R
+│   └── AHP_shrimp_EN.R
 │
 └── data/
-    └── Supplementary_Material_1.xlsx
+    └── supplementary_data_repository.xlsx
 ```
 
 ### Files
 
-- **`AHP_shrimp_waste_analysis.R`**: R script used to calculate the AHP priority vectors, consistency indicators, global priorities, and sensitivity analysis.
-- **`Supplementary_Material_1.xlsx`**: Contains the five aggregated pairwise comparison matrices, the priority vectors, and the consistency indicators reported in the study.
+- **`AHP_shrimp_EN.R`**: R script used to calculate the AHP priority vectors, consistency indicators, global priorities, and sensitivity analysis.
+- **`supplementary_data_repository.xlsx`**: Contains the five aggregated pairwise comparison matrices, the priority vectors, and the consistency indicators reported in the study.
 
 Individual judgments provided by the experts are not included in this repository. Only aggregated matrices are shared.
 
