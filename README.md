@@ -18,8 +18,9 @@ shrimp-waste-valorization-ahp/
 ├── scripts/
 │   └── AHP_shrimp_EN.R
 │
-└── data/
-    └── supplementary_data_repository.xlsx
+└── data/   
+    ├── supplementary_data_repository.xlsx
+    └── LICENSE
 ```
 
 ### Files
