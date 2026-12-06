@@ -19,8 +19,7 @@ shrimp-waste-valorization-ahp/
 │   └── AHP_shrimp_EN.R
 │
 └── data/   
-    ├── supplementary_data_repository.xlsx
-    └── LICENSE
+    └── supplementary_data_repository.xlsx
 ```
 
 ### Files
@@ -102,3 +101,14 @@ Individual expert responses are not disclosed.
 
 For questions regarding the methodology or the reproducibility of the analysis, please contact the corresponding author of the study.
 
+## Copyright, citation and academic use
+
+Copyright © 2026 [María Riera]. All rights reserved.
+
+This repository is publicly available for academic consultation, reference, and citation.
+
+Researchers are welcome to consult and cite this repository in academic publications, provided that the original source is properly acknowledged.
+
+Public access does not grant permission to reproduce, modify, redistribute, or commercially exploit the R script or aggregated data matrices. Such uses require prior authorization from the copyright holder.
+
+Individual expert judgments are confidential and are not included in this repository.
