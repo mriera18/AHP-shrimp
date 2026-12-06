@@ -103,7 +103,8 @@ For questions regarding the methodology or the reproducibility of the analysis, 
 
 ## Copyright, citation and academic use
 
-Copyright © 2026 [María Riera]. All rights reserved.
+Copyright © 2026. AHP-shrimp Project.
+All rights reserved.
 
 This repository is publicly available for academic consultation, reference, and citation.
 
